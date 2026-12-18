@@ -1,7 +1,11 @@
-# Sofware-Defined Radio Testbed for I/Q Imbalanced Communication Systems
-This repository contains the code for the paper:
+# Software-Defined Radio Testbed for I/Q Imbalanced Communication Systems
 
-Pendás-Recondo, Á.; López-Fernández, J.A.; González-Ayestarán, R. Sofware-Defined Radio Testbed for I/Q Imbalanced Single-Carrier Communication Systems. Electronics 2024, 13, 3002. https://doi.org/10.3390/electronics13153002
+## Please cite the paper
+
+
+> Pendás-Recondo, Á.; López-Fernández, J.A.; González-Ayestarán, R. "Software-Defined Radio Testbed for I/Q Imbalanced Single-Carrier Communication Systems". *Electronics 2024*, 13, 3002. DOI [10.3390/electronics13153002](https://doi.org/10.3390/electronics13153002).
+
+
 
 ![Alt text](graph.png)
 
